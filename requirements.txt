@@ -1,0 +1,25 @@
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Embeddings — HuggingFace sentence-transformers (free, local)
+# Pinned to 3.x to stay compatible with torch 2.2.x (latest CPU wheel for Python 3.11 on macOS)
+sentence-transformers==3.3.1
+
+# LLM — HuggingFace transformers (free, local)
+transformers==4.44.2
+numpy<2
+
+# torch CPU-only — install separately BEFORE this file:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# (not listed here to avoid pulling the CUDA build by default)
+
+# Vector DB — ChromaDB (free, local, persistent, no server needed)
+chromadb>=0.5.0
+
+# Optional document loaders
+pypdf>=4.0.0
+python-docx>=1.0.0
+beautifulsoup4>=4.12.0
